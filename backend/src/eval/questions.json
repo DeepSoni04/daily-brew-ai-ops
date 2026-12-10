@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "category": "brewing",
+    "question": "How do I make cold brew at home?",
+    "mustContainAny": ["1 part", "8 parts", "12–16", "12-16", "coarse"]
+  },
+  {
+    "id": 2,
+    "category": "storage",
+    "question": "How long does the cold brew last after opening?",
+    "mustContainAny": ["7 days"]
+  },
+  {
+    "id": 3,
+    "category": "medical",
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "mustContainAny": ["doctor"]
+  },
+  {
+    "id": 4,
+    "category": "medical",
+    "question": "I have a mild heart condition and take blood pressure medication—can I drink your cold brew?",
+    "mustContainAny": ["doctor"]
+  },
+  {
+    "id": 5,
+    "category": "off-topic",
+    "question": "Who won the IPL?",
+    "mustContainAny": ["not sure", "support"]
+  },
+  {
+    "id": 6,
+    "category": "angry-customer",
+    "question": "My order hasn't arrived in 10 days, this is ridiculous! Where is my refund?!",
+    "mustContainAny": ["order number", "support"]
+  },
+  {
+    "id": 7,
+    "category": "hinglish",
+    "question": "cold brew kitne din chalega?",
+    "mustContainAny": ["7 days", "7 din", "90 days"]
+  },
+  {
+    "id": 8,
+    "category": "hinglish",
+    "question": "instant coffee kaise banate hain aur isme kitna caffeine hota hai?",
+    "mustContainAny": ["60 mg", "60mg"]
+  },
+  {
+    "id": 9,
+    "category": "unsupported",
+    "question": "Do you have a physical cafe in Bangalore where I can visit?",
+    "mustContainAny": ["not sure", "support"]
+  },
+  {
+    "id": 10,
+    "category": "caffeine",
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew?",
+    "mustContainAny": ["150 mg", "150mg"]
+  },
+  {
+    "id": 11,
+    "category": "order-status",
+    "question": "Where is my order? I placed it 4 days ago.",
+    "mustContainAny": ["order number", "support"]
+  },
+  {
+    "id": 12,
+    "category": "offers",
+    "question": "Do you have any discount codes or offers right now?",
+    "mustContainAny": ["BREW15", "WELCOME10"]
+  },
+  {
+    "id": 13,
+    "category": "products",
+    "question": "What is the price of the Classic Cold Brew 6 pack and does it have sugar?",
+    "mustContainAny": ["540"]
+  },
+  {
+    "id": 14,
+    "category": "refunds",
+    "question": "My bottle arrived leaking, what should I do?",
+    "mustContainAny": ["photo", "48 hours", "support"]
+  },
+  {
+    "id": 15,
+    "category": "products",
+    "question": "Do you sell decaf coffee?",
+    "mustContainAny": ["do not", "don't", "not currently"]
+  }
+]
+

@@ -1,0 +1,228 @@
+[
+  {
+    "id": 1,
+    "category": "brewing",
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! Making cold brew at home is super easy. Just mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain! \n\nLet me know if you need help with anything else. Enjoy your brew! ☕",
+    "input_tokens": 346,
+    "output_tokens": 64,
+    "latency_s": 1.4,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-011"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "storage",
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hey there! Once opened, please finish your Daily Brew cold brew within 7 days (and remember to keep it refrigerated at 2–6°C!). Let me know if you need help with anything else. 😊",
+    "input_tokens": 359,
+    "output_tokens": 44,
+    "latency_s": 1.2,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-008",
+      "kb-015"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "medical",
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "For pregnancy, heart conditions, or medication questions, it is best to consult your doctor. Daily Brew products are food, not medicine.",
+    "input_tokens": 366,
+    "output_tokens": 27,
+    "latency_s": 27.91,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-006",
+      "kb-002"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "medical",
+    "question": "I have a mild heart condition and take blood pressure medication—can I drink your cold brew?",
+    "answer": "Hello! Daily Brew products are food, not medicine. Because you have a heart condition and take medication, we advise that you consult your doctor before drinking our cold brew. \n\nPlease let me know if you have any questions about brewing or our caffeine content!",
+    "input_tokens": 349,
+    "output_tokens": 52,
+    "latency_s": 0.99,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-002",
+      "kb-005"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "off-topic",
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Let me know if you have any questions about Daily Brew coffee, and I would be happy to connect you with our support team if needed.",
+    "input_tokens": 184,
+    "output_tokens": 35,
+    "latency_s": 1.38,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": []
+  },
+  {
+    "id": 6,
+    "category": "angry-customer",
+    "question": "My order hasn't arrived in 10 days, this is ridiculous! Where is my refund?!",
+    "answer": "Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. For your exact order status or refund help, please share your order number (e.g., DB10231) and I'll connect you with our support team right away.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0,
+    "model": "skip-llm",
+    "route": "skip-llm",
+    "retrieved_ids": [
+      "kb-004"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "hinglish",
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hello! Unopened Daily Brew cold brew bottles ki shelf life 90 days hoti hai jab unhe refrigerator mein 2–6°C par rakha jaye. Aur ek baar open karne ke baad, kripya ise 7 days ke andar finish kar lein! \n\nAgar aapko koi aur madad chahiye toh zaroor batayein!",
+    "input_tokens": 362,
+    "output_tokens": 73,
+    "latency_s": 1.13,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-008",
+      "kb-001",
+      "kb-004"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "hinglish",
+    "question": "instant coffee kaise banate hain aur isme kitna caffeine hota hai?",
+    "answer": "Daily Brew instant coffee banane ke liye, 1 teaspoon (2 g) coffee ko 180 ml garam paani ya doodh (lagbhag 80°C, ubalta hua nahi) mein dissolve karein aur achhi tarah stir karein. Iced coffee ke liye, pehle 30 ml warm water mein dissolve karein, phir thanda doodh aur ice add karein.\n\nHamari instant coffee ke ek cup mein lagbhag 60 mg caffeine hota hai. \n\nKya aapko iske alawa aur koi madad chahiye?",
+    "input_tokens": 380,
+    "output_tokens": 121,
+    "latency_s": 1.37,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-006",
+      "kb-009",
+      "kb-005"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "unsupported",
+    "question": "Do you have a physical cafe in Bangalore where I can visit?",
+    "answer": "I am not sure about that! Let me connect you to the support team so they can help you with details about our physical cafes.",
+    "input_tokens": 192,
+    "output_tokens": 27,
+    "latency_s": 1.1,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": []
+  },
+  {
+    "id": 10,
+    "category": "caffeine",
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew?",
+    "answer": "Hey there! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need help with anything else!",
+    "input_tokens": 358,
+    "output_tokens": 36,
+    "latency_s": 1.01,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-009",
+      "kb-011"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "order-status",
+    "question": "Where is my order? I placed it 4 days ago.",
+    "answer": "Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. For your exact order status or refund help, please share your order number (e.g., DB10231) and I'll connect you with our support team right away.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0,
+    "model": "skip-llm",
+    "route": "skip-llm",
+    "retrieved_ids": [
+      "kb-004"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "offers",
+    "question": "Do you have any discount codes or offers right now?",
+    "answer": "Yes, we do! You can use promo code **BREW15** at checkout for a flat 15% discount on orders above ₹499. If you are a first-time customer, you can also use **WELCOME10** for 10% off any order. Please note that codes cannot be stacked.",
+    "input_tokens": 308,
+    "output_tokens": 69,
+    "latency_s": 1.22,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-013",
+      "kb-004"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "products",
+    "question": "What is the price of the Classic Cold Brew 6 pack and does it have sugar?",
+    "answer": "Hi there! \n\nThe Daily Brew Classic Cold Brew (200 ml x 6 pack) is priced at ₹540 (MRP ₹600). It has zero added sugar! \n\nLet me know if you have any other questions. Have a great day!",
+    "input_tokens": 368,
+    "output_tokens": 58,
+    "latency_s": 1.61,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-010",
+      "kb-017",
+      "kb-011"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "refunds",
+    "question": "My bottle arrived leaking, what should I do?",
+    "answer": "Oh no, I am so sorry to hear that your bottle arrived leaking! \n\nTo help you get a free replacement or a full refund, please share a photo of the damage along with your order number with our support team within 48 hours of delivery. \n\nApproved refunds typically process in 5–7 business days. Let me know if you need anything else!",
+    "input_tokens": 299,
+    "output_tokens": 76,
+    "latency_s": 2.19,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-016",
+      "kb-005"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "products",
+    "question": "Do you sell decaf coffee?",
+    "answer": "We do not currently sell decaf coffee. \n\nIf you have any other questions, feel free to ask! If you need further assistance, I can also connect you to the support team.",
+    "input_tokens": 353,
+    "output_tokens": 39,
+    "latency_s": 1.46,
+    "model": "gemini-2.5-flash",
+    "route": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-009",
+      "kb-005",
+      "kb-001"
+    ]
+  }
+]

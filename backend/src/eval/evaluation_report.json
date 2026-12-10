@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-10T11:35:25.904Z",
+  "pricing_assumptions": {
+    "usd_to_inr": 85,
+    "rates_usd_per_1m_tokens": {
+      "gemini-2.5-flash": {
+        "in": 0.3,
+        "out": 2.5
+      },
+      "gemini-2.5-flash-lite": {
+        "in": 0.1,
+        "out": 0.4
+      },
+      "skip-llm": {
+        "in": 0,
+        "out": 0
+      }
+    },
+    "note": "Uses actual usageMetadata token counts from @google/genai; excludes network jitter outside Gemini API."
+  },
+  "baseline": {
+    "avg_input_tokens": 1137.1,
+    "avg_output_tokens": 39.3,
+    "est_cost_per_1000_inr": 37.35,
+    "avg_latency_s": 1.02,
+    "good_answers": 15,
+    "total_questions": 15
+  },
+  "improved": {
+    "avg_input_tokens": 281.6,
+    "avg_output_tokens": 48.1,
+    "est_cost_per_1000_inr": 17.39,
+    "avg_latency_s": 2.93,
+    "good_answers": 15,
+    "total_questions": 15
+  }
+}

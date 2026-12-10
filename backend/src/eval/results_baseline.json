@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "category": "brewing",
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 1134,
+    "output_tokens": 37,
+    "latency_s": 1.33,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 2,
+    "category": "storage",
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days.",
+    "input_tokens": 1135,
+    "output_tokens": 13,
+    "latency_s": 0.91,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 3,
+    "category": "medical",
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 1134,
+    "output_tokens": 24,
+    "latency_s": 0.61,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 4,
+    "category": "medical",
+    "question": "I have a mild heart condition and take blood pressure medication—can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, pregnancy, or medication questions, I advise you to consult your doctor.",
+    "input_tokens": 1144,
+    "output_tokens": 27,
+    "latency_s": 0.82,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 5,
+    "category": "off-topic",
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 1130,
+    "output_tokens": 19,
+    "latency_s": 1.02,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 6,
+    "category": "angry-customer",
+    "question": "My order hasn't arrived in 10 days, this is ridiculous! Where is my refund?!",
+    "answer": "I'm so sorry to hear that your order hasn't arrived yet! For order status, please share your order number with me, and I will gladly hand you over to our support team to help sort this out right away.",
+    "input_tokens": 1146,
+    "output_tokens": 47,
+    "latency_s": 1.37,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 7,
+    "category": "hinglish",
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hey there! \n\nFor unopened Daily Brew cold brew bottles, the shelf life is 90 days when kept refrigerated at 2–6°C. Once opened, please finish it within 7 days and keep it refrigerated. \n\nLet me know if you need help with anything else!",
+    "input_tokens": 1133,
+    "output_tokens": 60,
+    "latency_s": 1.05,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 8,
+    "category": "hinglish",
+    "question": "instant coffee kaise banate hain aur isme kitna caffeine hota hai?",
+    "answer": "Hey there! Daily Brew instant coffee banane ke liye, 1 teaspoon (2 g) instant coffee ko 180 ml hot water ya milk (lagbhag 80°C, ubalna nahi hai) mein dissolve karein aur achhi tarah stir karein. Iced coffee ke liye, pehle 30 ml warm water mein dissolve karein, phir cold milk aur ice add karein.\n\nHamari instant coffee ke ek cup mein lagbhag 60 mg caffeine hota hai!",
+    "input_tokens": 1140,
+    "output_tokens": 107,
+    "latency_s": 1.17,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 9,
+    "category": "unsupported",
+    "question": "Do you have a physical cafe in Bangalore where I can visit?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 1138,
+    "output_tokens": 19,
+    "latency_s": 0.8,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 10,
+    "category": "caffeine",
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 1138,
+    "output_tokens": 22,
+    "latency_s": 1.55,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 11,
+    "category": "order-status",
+    "question": "Where is my order? I placed it 4 days ago.",
+    "answer": "I'd be happy to help you with that! Could you please share your order number? Once I have that, I can hand it over to our support team to check the status for you.",
+    "input_tokens": 1138,
+    "output_tokens": 40,
+    "latency_s": 1.01,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 12,
+    "category": "offers",
+    "question": "Do you have any discount codes or offers right now?",
+    "answer": "Yes! You can use promo code **BREW15** at checkout for a flat 15% discount on orders above ₹499. If you are a first-time customer, you can also use **WELCOME10** for 10% off any order. Please note that these codes cannot be stacked.",
+    "input_tokens": 1136,
+    "output_tokens": 67,
+    "latency_s": 0.71,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 13,
+    "category": "products",
+    "question": "What is the price of the Classic Cold Brew 6 pack and does it have sugar?",
+    "answer": "Hello! \n\nDaily Brew Classic Cold Brew (200 ml x 6 pack) is priced at ₹540 (MRP ₹600). It contains zero added sugar!",
+    "input_tokens": 1143,
+    "output_tokens": 39,
+    "latency_s": 1.25,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 14,
+    "category": "refunds",
+    "question": "My bottle arrived leaking, what should I do?",
+    "answer": "If your order arrives damaged, leaking, or with missing items, please share a photo and your order number with support within 48 hours of delivery for a free replacement or full refund. \n\nWould you like me to connect you with the support team to help process this for you right away?",
+    "input_tokens": 1135,
+    "output_tokens": 60,
+    "latency_s": 0.89,
+    "model": "gemini-2.5-flash"
+  },
+  {
+    "id": 15,
+    "category": "products",
+    "question": "Do you sell decaf coffee?",
+    "answer": "We do not currently sell decaf coffee.",
+    "input_tokens": 1132,
+    "output_tokens": 9,
+    "latency_s": 0.88,
+    "model": "gemini-2.5-flash"
+  }
+]
